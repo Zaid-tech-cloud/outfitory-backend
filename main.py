@@ -215,12 +215,12 @@ www.outfitory.com
             )
             msg.attach(part)
 
-      server = smtplib.SMTP_SSL("smtp.gmail.com", 465)
-      server.login(SENDER_EMAIL, APP_PASSWORD)
-        text = msg.as_string()
-        server.sendmail(SENDER_EMAIL, receiver_email, text)
-        server.quit()
-        return True
+            server = smtplib.SMTP_SSL("smtp.gmail.com", 465)
+            server.login(SENDER_EMAIL, APP_PASSWORD)
+            text = msg.as_string()
+            server.sendmail(SENDER_EMAIL, receiver_email, text)
+            server.quit()
+            return True
     except Exception as e:
         print(f"❌ Email sending failed error: {e}")
         return False
