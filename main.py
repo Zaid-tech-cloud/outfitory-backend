@@ -24,7 +24,7 @@ app.add_middleware(
 )
 
 # 🔑 CONFIGURATION: Apni Details Yahan Dalein
-SENDER_EMAIL = "zaidn2931@gmail.com"       # <-- Yahan apna Gmail address likhein
+SENDER_EMAIL = "znisar876@gmail.com"       # <-- Yahan apna Gmail address likhein
 APP_PASSWORD = "etvf ebtj oypq eidm"       # <-- Yahan apna 16 hindo ka App Password paste karein
 
 def init_db():
