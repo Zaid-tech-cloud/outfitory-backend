@@ -214,9 +214,9 @@ www.outfitory.com
                 f"attachment; filename={os.path.basename(pdf_path)}",
             )
             msg.attach(part)
-
-            server = smtplib.SMTP_SSL("smtp.gmail.com", 465)
-            server.login(SENDER_EMAIL, APP_PASSWORD)
+            server = smtplib.SMTP("smtp-relay.brevo.com", 587)
+            server.starttls()
+            server.login("af3be3001@smtp-brevo.com", "xsmtpsib-09aab754a35d8edc4a490132f444fd1c6514374628791a669207e523849d6d52-AGbzun7slLjPI1fy")
             text = msg.as_string()
             server.sendmail(SENDER_EMAIL, receiver_email, text)
             server.quit()
